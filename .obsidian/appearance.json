@@ -3,5 +3,6 @@
   "interfaceFontFamily": "SF Pro",
   "textFontFamily": "SF Pro",
   "monospaceFontFamily": "Iosevka,SF Mono",
-  "cssTheme": "Minimal"
+  "cssTheme": "Minimal",
+  "showRibbon": true
 }
